@@ -1,0 +1,159 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+body{
+    background: linear-gradient(#111 ,#222);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.contener{
+    background: rgba(255, 255,255,0.2);
+    width: 80%;
+    height: 80%;
+    
+    margin: auto;
+    padding: 20px;
+    border-radius: 20px;
+     overflow: hidden;
+   
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.logo{
+color: aliceblue;
+text-decoration: none;
+text-transform: uppercase;
+font-size: 40px;
+font-weight: 400;
+letter-spacing: 2px;
+margin-left: 20px;
+}
+nav ul li {
+    display: inline-block;
+    margin: 0 40px;
+    text-decoration: none;
+    color: aliceblue
+    
+    
+
+}
+nav ul li a {
+  
+  
+    text-decoration: none;
+    color: aliceblue;
+    text-transform: uppercase;
+    font-size: 18px;
+    font-weight: 200;
+    
+    
+
+}
+nav ul li a:hover{
+  
+  color:#e80202 ;
+}
+
+body::after{
+    content:'' ;
+    width: 100%;
+    height: 100%;
+    background: red;
+    position: absolute;
+    clip-path: circle(40% at right 70%);
+    z-index: -1;
+}
+.content{
+    display: flex;
+   justify-content: space-between;
+   align-items: center;
+   height: 100%;
+   width: 80%;
+  
+margin: auto
+
+}
+.content .text h2{
+  
+   
+    width: 60%;
+color: aliceblue;
+    
+ font-size:40px;
+ margin: 15px 0;
+    
+    letter-spacing: 2px;
+    text-transform: uppercase
+}
+.content .text p{
+    color: aliceblue;
+    width: 40%;
+font-size: 20px;
+letter-spacing: 2px;
+}
+
+
+.content .image{
+    width: 50%;
+
+}
+.content .image img{
+    width: 400px;
+}
+@media  (max-width:900px) 
+{
+   .content{
+    flex-direction: column;
+    justify-content: center;
+   }
+   
+
+.content .image, .content .text
+{
+    width: 90%;
+}
+.content .text h2{
+    font-size: 35px;
+    width: 120%;
+  
+}
+.content .text p{
+    font-size: 20px;
+    width: 80%;
+  
+}
+.content .image img{
+    width: 80%;
+
+}
+nav{
+
+ flex-direction: column;
+    justify-content: center;
+    
+   }
+   nav ul li{
+    margin: 0 10px;
+   }
+
+body::after{
+    content:'' ;
+    width: 100%;
+    height: 100%;
+    background: red;
+    position: absolute;
+    clip-path: circle(50% at bottom);
+    z-index: -1;
+}
+  
+
+}
